@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Produto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topo">
+    <div class="logo">Itapema</div>
+    <nav>
+        <a href="#">Novidades</a>
+        <a href="#">Sandálias</a>
+        <a href="#">Kids e Baby</a>
+        <a href="#">Outlet 50% Off</a>
+        <a href="#">Sustentabilidade</a>
+    </nav>
+</header>
+
+
+<div class="container">
+
+    <div class="galeria">
+        <div class="miniaturas">
+            <img src="assets/img2.png">
+            <img src="assets/img3.png">
+        </div>
+
+        <div class="principal">
+            <img src="assets/img1.png">
+        </div>
+
+        <div class="cor" onclick="selecionarCor(this, 'Rosa')">
+    <img src="assets/rosa.png" alt="Rosa">
+</div>
+<div class="cor" onclick="selecionarCor(this, 'Azul')">
+    <img src="assets/azul.png" alt="Azul">
+</div>
+<div class="cor ativa" onclick="selecionarCor(this, 'Cinza')">
+    <img src="assets/cinza.png" alt="Cinza">
+</div>
+    </div>
+</div>
+
+   
+    <div class="info">
+
+        <h1>Sandália de dedo Ipanema Temas Infantil</h1>
+
+        <p class="codigo">Cód: 25479</p>
+
+        <p class="preco-antigo">R$22,99</p>
+        <p class="preco">R$11,49</p>
+
+        <p class="parcelamento">1x R$11,49 s/ juros</p>
+
+
+        <h3>Cor</h3>
+        <div class="cores">
+            <div class="cor"></div>
+            <div class="cor"></div>
+            <div class="cor ativa"></div>
+        </div>
+
+        <h3>Tamanho</h3>
+        <div class="tamanhos">
+            <button>23/24</button>
+            <button>25/26</button>
+            <button>27/28</button>
+            <button class="ativo">29/30</button>
+            <button>31/32</button>
+        </div>
+
+        <button class="comprar">Comprar</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
